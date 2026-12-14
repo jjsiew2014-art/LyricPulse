@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/karaoke-core",
+    "crates/karaoke-audio",
+    "crates/karaoke-exporter",
+    "crates/karaoke-pybridge",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rusqlite = { version = "0.32", features = ["bundled"] }
+thiserror = "1.0"
+rustfft = "6.2"
+pyo3 = { version = "0.27", features = ["extension-module"] }

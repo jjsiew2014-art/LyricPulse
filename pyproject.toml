@@ -1,0 +1,47 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "karaoke-studio"
+version = "0.1.0"
+license = "GPL-3.0-only"
+description = "Cross-platform AI-powered KTV karaoke subtitle studio (Rust + Python + PySide6)"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.7",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "soundfile>=0.12",
+    "pypinyin>=0.51",
+    "pycantonese>=4.0,<6",
+]
+
+[project.optional-dependencies]
+ai-cpu = [
+    "onnxruntime>=1.18",
+    "faster-whisper>=1.0",
+]
+ai-cuda = [
+    "onnxruntime-gpu>=1.18",
+    "faster-whisper>=1.0",
+    "ctranslate2>=4.3",
+]
+ai-macos-metal = [
+    "onnxruntime>=1.18",
+    "mlx-whisper>=0.4",
+]
+packaging = [
+    "pyinstaller>=6.6",
+    "maturin>=1.7,<2.0",
+    "Pillow>=10.4",
+]
+
+[tool.maturin]
+manifest-path = "crates/karaoke-pybridge/Cargo.toml"
+module-name = "karaoke_pybridge"
+features = ["pyo3/extension-module"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

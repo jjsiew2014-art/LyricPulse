@@ -1,0 +1,43 @@
+"""Extra i18n strings for the interactive keyboard shortcuts editor (merged by app.i18n)."""
+
+TEXT = {
+    "zh": {
+        "sc2_search_ph": "搜索快捷键或功能...",
+        "sc2_scheme_default": "LyricPulse 默认",
+        "sc2_scheme_premiere": "Premiere Pro 风格",
+        "sc2_reset_all": "重置全部",
+        "sc2_reset_one": "恢复默认",
+        "sc2_capture": "按下新快捷键... · Esc 取消",
+        "sc2_conflict": "「{key}」已被「{action}」占用，请换一个组合",
+        "sc2_applied": "已将「{action}」设为 {key}",
+        "sc2_reset_done": "已恢复默认快捷键",
+        "sc2_fixed": "鼠标操作，不可修改",
+        "sc2_modified": "已自定义",
+    },
+    "zh-TW": {
+        "sc2_search_ph": "搜尋快速鍵或功能...",
+        "sc2_scheme_default": "LyricPulse 預設",
+        "sc2_scheme_premiere": "Premiere Pro 風格",
+        "sc2_reset_all": "重設全部",
+        "sc2_reset_one": "還原預設",
+        "sc2_capture": "按下新快速鍵... · Esc 取消",
+        "sc2_conflict": "「{key}」已被「{action}」佔用，請換一個組合",
+        "sc2_applied": "已將「{action}」設為 {key}",
+        "sc2_reset_done": "已還原預設快速鍵",
+        "sc2_fixed": "滑鼠操作，無法修改",
+        "sc2_modified": "已自訂",
+    },
+    "en": {
+        "sc2_search_ph": "Search shortcuts or actions...",
+        "sc2_scheme_default": "LyricPulse Default",
+        "sc2_scheme_premiere": "Premiere Pro Style",
+        "sc2_reset_all": "Reset all",
+        "sc2_reset_one": "Restore default",
+        "sc2_capture": "Press new shortcut... · Esc to cancel",
+        "sc2_conflict": "\"{key}\" is already used by \"{action}\". Choose another combination",
+        "sc2_applied": "\"{action}\" set to {key}",
+        "sc2_reset_done": "Shortcuts restored to defaults",
+        "sc2_fixed": "Mouse gesture, not rebindable",
+        "sc2_modified": "Customized",
+    },
+}

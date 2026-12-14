@@ -1,0 +1,102 @@
+# --- Python & Virtual Environments ---
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Rust & Native Build Outputs ---
+target/
+packaging/setup_launcher/target/
+*.rs.bk
+*.pdb
+*.lib
+*.exp
+*.dll
+*.pyd
+*.so
+*.dylib
+*.whl
+
+# --- PyInstaller, Bundles & Release Installers ---
+build/
+dist/
+LyricPulse.app/
+packaging/bin/
+packaging/fonts/
+release/*.exe
+release/*.dmg
+release/*.zip
+release/*.tar.gz
+release/beta-audit/
+
+# --- Local AI Models, Caches & Runtime Databases ---
+models/
+_studio_cache/
+*_cache/
+.lyricpulse/
+.karaoke_studio/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- User Projects, Media, Exports & Test Assets (Privacy / Copyright) ---
+exports/
+test assets/
+*.kproj
+*.kpack
+*.mov
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.lrc
+*.elrc
+*.srt
+*.ass
+
+# --- Personal Config, Secrets, Logs & Internal Notes ---
+.env
+.env.*
+*.pem
+*.key
+settings.json
+lyricpulse-first-run.json
+*.log
+*.tmp
+*.bak
+LyricPulse 项目分析.md
+发布前审计报告.md
+启动 LyricPulse.bat
+启动 LyricPulse.command
+
+# --- OS & IDE Metadata ---
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
